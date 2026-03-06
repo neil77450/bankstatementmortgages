@@ -1,7 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Bank Statement Mortgage Knowledge Base",
+  "name": "Self-Employed Mortgage Knowledge Base",
   "colors": {
     "primary": "#2563EB",
     "light": "#3B82F6",
@@ -13,20 +13,46 @@
       {
         "group": "The Big Picture",
         "pages": [
-          "getting-started/what-is-bank-statement-mortgage",
-          "getting-started/who-qualifies",
-          "getting-started/bank-statement-vs-traditional"
+          "getting-started/self-employed-mortgages-overview",
+          "getting-started/choosing-the-right-loan-type",
+          "getting-started/who-qualifies"
         ]
       },
       {
-        "group": "Income Calculation",
+        "group": "Bank Statement Loans",
         "pages": [
+          "getting-started/what-is-bank-statement-mortgage",
+          "getting-started/bank-statement-vs-traditional",
           "income-calculation/how-income-is-calculated",
           "income-calculation/personal-vs-business-statements",
           "income-calculation/expense-factor-explained",
           "income-calculation/12-month-vs-24-month-programs",
           "income-calculation/handling-multiple-accounts",
           "income-calculation/deposits-to-exclude"
+        ]
+      },
+      {
+        "group": "1099 Loans",
+        "pages": [
+          "1099-loans/what-is-1099-loan",
+          "1099-loans/who-qualifies-1099",
+          "1099-loans/1099-income-calculation"
+        ]
+      },
+      {
+        "group": "P&L Loans",
+        "pages": [
+          "pl-loans/what-is-pl-loan",
+          "pl-loans/who-qualifies-pl",
+          "pl-loans/pl-income-calculation"
+        ]
+      },
+      {
+        "group": "Asset Depletion Loans",
+        "pages": [
+          "lender-programs/asset-depletion-alternatives",
+          "asset-depletion/eligible-assets",
+          "asset-depletion/calculation-methods"
         ]
       },
       {
@@ -55,8 +81,7 @@
           "lender-programs/program-comparison-overview",
           "lender-programs/rate-factors-pricing-adjustments",
           "lender-programs/loan-amount-limits",
-          "lender-programs/interest-only-options",
-          "lender-programs/asset-depletion-alternatives"
+          "lender-programs/interest-only-options"
         ]
       },
       {
